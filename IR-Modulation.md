@@ -5,6 +5,7 @@ Since I've already used the IR receiver chip TSOP4838, I also used them in this 
 To transmit information over IR we need to define a protocol, which says how the informations are represented. For simpler drawing I'm showing the inverted output signal of the receiver chip (so the HIGH level parts in the image are actually LOW level parts at the receiver output).
 ![](https://github.com/lucullusTheOnly/OpenLaserTag/blob/master/Wiki/LaserTag_IR_Modulation.png?raw=true)
 The transmission starts with a start pulse, which is 800µs long. Then a pause of 700µs follows. After that two bytes of information are transmitted: a pulse duration of 500µs denotes a '0' and a pulse duration of 200µs denotes a '1'. The ATTiny detects these with the pulseIn() function. Since reality doesn't give you such exact values, the duration can be 100µs shorter or longer than the expected value. This is an experimental value and can be adjusted if necessary. Every pulse is followed by the 700µs long pause.
+Note: The duration of the pulses can be varied, so these values are only the default values.
 
 The two bytes are divided in different fields depending on the first bit, which determines, if the IR signal was game signal (for example from a player base or other peripheries) - denoted by a '1' - or a shot from a tagger or other combat system - denoted by a '0'. For a shot we have the following information coded in the IR signal:
 ![](https://github.com/lucullusTheOnly/OpenLaserTag/blob/master/Wiki/LaserTag_IR_protocol.png?raw=true)
