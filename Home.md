@@ -5,5 +5,3 @@ Basic information about the Tagger system and how it works:
 * IR-Modulation
 * Android app
 * XML game file
-
-Here you can find the reference for programming your own OpenLaserTag game.
