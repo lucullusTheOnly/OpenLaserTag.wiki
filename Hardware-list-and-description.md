@@ -1,7 +1,8 @@
 Since you can customize your own tagger system and the price for the components varies depending on time and distributor, the overall price cannot be given exactly. I will list here some possibilities and prices, for which I've found the components on websites like amazon or aliexpress at the time of writing this article (2017). These prices contain no warranty and can change at any time. I will not update this page, if the prices change.
 
 For components like the arduino nano, it's far cheaper to order them directly from Asia through aliexpress, though you have to deal with delivery times of up to 2 months. When using aliexpress I prefer getting the products with free shipping, since, with the small number of articles a maker buys, the lower prices cannot make up for the shipping costs.
-Hardware list
+
+## Hardware list
 Components needed for the tagger (without receiver modules)
 
 Component                           |  Supplier	 |Package | Needed Number | Prize p. package | Prize p. component
@@ -13,9 +14,11 @@ I²C Port Expander PCF8574A          | aliexpress |   10   |   1    | 14.02€  
 RGB LED 5mm (common cathode)        | amazon     |   50   | ca. 6  |  3.57€   |  0.07€
 Bipolar transistor NPN (standard model)|amazon	|100	|ca. 6	|1.75€	|0.02€
 HC06 Bluetooth Serial Module	|aliexpress	 |1	|1	|2.62€	|2.62€
- 	 	 	 	 	 
- 	 	 	 	 	 
+ 
+
+ 	 	 
 Components needed for each receiver module
+
 Component	| Supplier	| Package |Needed Number | Prize p. package | Prize p. component
 ----------------|---------------|---------|--------------|------------------|------------------
 IR Receiver TSOP4838	|aliexpress	|10	|3	|2.99€	|0.30€
